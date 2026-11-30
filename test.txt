@@ -2,4 +2,4 @@ Issue #1: It's the feature - 1
 Issue #2: It's the feature - 2
 Issue #3: It's the feature - 3
 Issue #6: Fixed the bug in the feature - 3
-Issue #4435453435453543345435: It's the feature - 234234423542334554334
+Issue #4: It's the feature - 4
