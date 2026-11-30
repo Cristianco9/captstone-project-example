@@ -1,1 +1,1 @@
-print("Ussue #1: It's the fuature - 1")
+print("Ussue #1: It's the feature - 1")
