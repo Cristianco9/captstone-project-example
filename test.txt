@@ -1,3 +1,4 @@
-Ussue #1: It's the fuature - 1
-Ussue #2: It's the feature - 2
-Ussue #3: It's the feature - 3
+Issue #1: It's the feature - 1
+Issue #2: It's the feature - 2
+Issue #3: It's the feature - 3
+Issue #6: Fixed the bug in the feature - 3
