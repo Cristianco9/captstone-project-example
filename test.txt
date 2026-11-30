@@ -3,3 +3,4 @@ Issue #2: It's the feature - 2
 Issue #3: It's the feature - 3
 Issue #6: Fixed the bug in the feature - 3
 Issue #4: It's the feature - 4
+Issue #5: It's the feature - 5
